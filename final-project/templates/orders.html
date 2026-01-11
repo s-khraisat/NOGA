@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    MyOrders
+{% endblock %}
+
+{% block main %}
+
+{% for order in orders %}
+  <div class="order-container d-flex flex-column m-4 border  p-4">
+    <div class="order-header d-flex justify-content-between align-items-center">
+      <h4>Order ID: {{ order.order_id }}</h4>
+      <div class="order-total">Total: {{ order.total_price }}</div>
+    </div>
+
+    <div class="products-container d-flex flex-wrap">
+      {% for product in order.products %}
+        <div class="product-card d-flex flex-column m-2">
+          <img src="{{ url_for('static', filename=product.picture_path) }}" alt="{{ product.name }}" class="img-fluid rounded-4" style="width: 150px; height=100px">
+          <h5 class="product-name">{{ product.name }}</h5>
+          <p class="product-price">Price: {{ product.price }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+{% endfor %}
+
+
+{% endblock %}
+

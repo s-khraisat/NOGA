@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+
+{% block title %}
+  Cart
+{% endblock %}
+
+{% block main %}
+  <div class="container">
+    {% for product in products %}
+<div class="product-card d-flex flex-row m-4 border  p-4">
+  <img src="{{ url_for('static', filename=product.picture_path) }}" alt="{{ product.name }}" class="img-fluid rounded-4">
+  <div class="product-info">
+    <h5 class="product-name">{{ product.name }}</h5>
+    <p class="product-price">Price: {{ product.price }}</p>
+  </div>
+</div>
+
+{% endfor %}
+
+    <div class="position-fixed bottom-0 end-0 p-4">
+      <p class="total">Total: {{ total }}</p>
+      <form method="POST" action="/purchase"><button type="submit" class="btn btn-primary">purchase</button></form>
+    </div>
+  </div>
+{% endblock %}

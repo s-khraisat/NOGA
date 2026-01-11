@@ -1,0 +1,181 @@
+/* Size for brand */
+nav .navbar-brand
+{
+    font-size: xx-large;
+}
+
+/* Colors for brand */
+nav .navbar-brand .p1
+{
+    color: #DBB3B1;
+}
+nav .navbar-brand .p2
+{
+    color: #C89FA3;
+}
+nav .navbar-brand .p3
+{
+    color: #A67F8E;
+}
+nav .navbar-brand .p4
+{
+    color: #6C534E;
+}
+
+body{
+	background-color:#BBE2F7;
+
+
+}
+/*set the nav bar items links colors and change when hover*/
+nav.my-bg.navbar.navbar-expand-md a.nav-link {
+  color: #A67F8E;
+
+}
+nav.my-bg.navbar.navbar-expand-md a.nav-link:hover {
+  color: #6C534E;
+
+}
+/*changing tha tabs pane color and border*/
+.my-bg{
+	background-color: #B7E3FA;
+	border-bottom: 1px solid #8FD3F7;
+
+
+}
+/*changing the footer color */
+.mb-5.small.text-center{
+	color:#b696a2 ;
+}
+
+
+
+  .bottom-0 {
+    bottom: 1rem; /* Adjust bottom position as needed */
+  }
+
+  .end-0 {
+    right: 1rem; /* Adjust right position as needed */
+  }
+
+/* Container for product cards */
+.products-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+/* General container for each order */
+.order-container {
+  margin: 4rem 0;
+  padding: 2rem;
+  border-radius: 5px;
+  background-color: #8FD3F7; /* Match product card background */
+  border: 2px solid #8FD3F7; /* Match product card border */
+}
+
+/* Header with order information */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: #8F6374; /* Adjust text color for readability */
+  border-bottom: 2px solid #58bdf3; /* Match product card border */
+}
+
+/* Order ID */
+.order-header h4 {
+  font-weight: bold;
+}
+
+/* Total price */
+.order-total {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 1rem;
+  color: #A67F8E; /* Adjust text color for emphasis */
+}
+
+.product-card {
+  display: flex;
+  width: auto; /* Allow cards to fit content */
+  overflow: visible; /* Prevent fixed positioning on scroll */
+  background-color: #8FD3F7; /* Warm container color */
+  border-radius: 0.5rem; /* Soften image edges */
+  border: 2px solid #8FD3F7; /* Subtle border color */
+}
+
+.product-card img {
+  width: 150px; /* Adjust as needed */
+  height: 100px; /* Adjust as needed */
+  border-radius: 0.5rem; /* Soften image edges */
+  border: 2px solid #8FD3F7; /* Subtle border color */
+
+
+}
+
+.product-info {
+  margin-left: 1rem;
+}
+
+.product-name {
+  font-family: 'Open Sans', sans-serif; /* Example font for readability */
+  font-weight: 600;
+  color: #8F6374;}
+
+.product-price{
+  font-family: 'Open Sans', sans-serif; /* Example font for readability */
+  color: #A67F8E;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between; /* Evenly space buttons */
+}
+
+.btn {
+  font-size: 14px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+}
+/*fav*/
+.btn-group a.btn-outline-secondary {
+  border: 2px solid #dabec1; /* Subtle border color */
+  color:#c79ea1;
+  font-family: 'Open Sans', sans-serif; /* Example font for readability */
+}
+/*cart*/
+.btn-group a.btn-primary {
+  background-color: #dabec1; /* New button color */
+  border-color:#dabec1;
+  font-family: 'Open Sans', sans-serif; /* Example font for readability */
+
+}
+.btn-group a.btn-primary:hover {
+  background-color: #bf8f94; /* New button color */
+}
+.position-fixed {
+  border: 2px solid #C89FA3;
+  background-color: white;
+  color: #C89FA3;
+  border-radius: 0.5rem; /* Soften the edges */
+  max-width: 250px; /* Set a maximum width */
+  padding: 1rem; /* Adjust padding as needed */
+}
+
+.position-fixed {
+  position: fixed; /* Ensure button stays fixed even when scrolling */
+  z-index: 100;     /* Elevate button above other content */
+}
+
+.total {
+  background-color:white ; /* Background color for "Total" text */
+  color: #bc8a8f; /* White text for readability */
+  padding: 0.5rem; /* Adjust as needed for spacing */
+  border-radius: 0.5rem; /* Soften edges for visual appeal */
+}
+
+.btn-primary {
+  background-color: #C89FA3; /* Consistent button color */
+  border-color: #C89FA3; /* Match button border to overall color scheme */
+}

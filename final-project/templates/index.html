@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    HomePage
+{% endblock %}
+
+{% block main %}
+    {% for product in products %}
+    <div class="product-card d-flex flex-row m-4 border  p-4">
+      <img src="{{ url_for('static', filename=product.picture_path) }}" alt="{{ product.name }}" class="img-fluid rounded-4">
+      <div class="product-info">
+        <h5 class="product-name">{{ product.name }}</h5>
+        <p class="product-price">Price: {{ product.price }}</p>
+        <div class="btn-group">
+          <a href="{{ url_for('addfav', product_id=product.id) }}" class="btn btn-outline-secondary">Add to Favorites</a>
+          <a href="{{ url_for('addcart', product_id=product.id) }}" class="btn btn-primary">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+{% endfor %}
+{% endblock %}

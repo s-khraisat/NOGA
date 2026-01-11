@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Products
+{% endblock %}
+
+{% block main %}
+    {% for product in products %}
+  <div class="product d-flex flex-column m-4 border border-light p-4">
+    <img src="{{ url_for('static', filename=product.picture_path) }}" alt="{{ product.name }}" class="img-fluid">
+    <p>Price: {{ product.price }}</p>
+    <div class="btn">
+      <a href="{{ url_for('addfav', product_id=product.id) }}" class="btn btn-secondary">Add to Favorites</a>
+      <a href="{{ url_for('addcart', product_id=product.id) }}" class="btn btn-primary">Add to Cart</a>
+    </div>
+  </div>
+{% endfor %}
+{% endblock %}
